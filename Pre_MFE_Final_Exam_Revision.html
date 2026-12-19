@@ -1,0 +1,1124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pre-MFE Statistics — Final Exam Revision</title><style>
+:root{color-scheme:light;--ink:#182b38;--muted:#5b6b77;--teal:#0c6767;--border:#dde4e8;--page:#f3f5f6;--card:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:75px}body{margin:0;background:var(--page);font:16px/1.64 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}a{color:var(--teal);text-underline-offset:3px}button,select,input{font:inherit}button,select{border:1px solid var(--border);border-radius:7px;background:white;color:var(--ink);padding:7px 11px}button{cursor:pointer}button:hover,summary:hover,nav a:hover{background:#e8f4f1}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #37a69d;outline-offset:3px}header{background:#102d37;color:white;padding:45px 24px 38px}header .inner{max-width:980px;margin:auto}header p{color:#d2e1e4;margin:8px 0 0}header h1{color:white;font-size:clamp(29px,5vw,46px);font-weight:690;line-height:1.15;letter-spacing:-.035em;margin:7px 0 17px}.eyebrow{font-size:13px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#9ed9d2}.toolbar{position:sticky;top:0;background:#ffffffef;border-bottom:1px solid var(--border);z-index:5;backdrop-filter:blur(12px)}.toolbar .inner{max-width:980px;padding:10px 23px;margin:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.toolbar a{font-weight:650;margin-right:auto;text-decoration:none}.toolbar button{font-size:13px}.wrap{max-width:1028px;margin:auto;padding:24px}nav,article{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:clamp(18px,4vw,36px);margin:0 0 24px;box-shadow:0 2px 5px #102d3707}nav h2{margin:0 0 14px;font-size:22px;color:var(--ink);border:none;padding:0}.navgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 14px}.navgrid a{display:block;border:1px solid #e3e8ea;border-radius:7px;padding:9px 12px;text-decoration:none;color:var(--teal);font-weight:550;font-size:15px}.navgrid a:last-child{background:#edf7f3;border-color:#c2ddd6;font-weight:680}article h1{font-size:clamp(25px,3.8vw,34px);font-weight:690;letter-spacing:-.025em;line-height:1.2;margin:0 0 4px;color:#163d46}article h2{font-size:20px;margin:29px 0 12px;border-bottom:1px solid var(--border);padding-bottom:7px;color:var(--ink)}.prompt{background:#f0f6f7;border-left:4px solid #3c818b;padding:13px 18px;margin:18px 0 24px;border-radius:0 8px 8px 0}.prompt::before{content:"EXAM QUESTION";display:block;font-size:11px;font-weight:750;letter-spacing:.09em;color:#416975;margin-bottom:7px}.prompt p{margin:0}.prompt table{margin-bottom:0}p{margin:12px 0}math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math",math;font-size:1.08em}math[display="block"]{display:block;margin:17px auto;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:3px 0}details{border:1px solid var(--border);border-radius:7px;margin:8px 0;background:#fff}summary{cursor:pointer;padding:11px 14px;font-weight:600;color:#1e5961;border-radius:7px;line-height:1.45}details[open]{padding-bottom:10px}details[open] summary{background:#edf6f3;border-bottom:1px solid var(--border);border-radius:7px 7px 0 0}details>p,details>ul,details>ol{margin:12px 16px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--border)}th{background:#edf3f4;font-weight:650}tr:last-child td{border-bottom:0}.back{font-size:13px;font-weight:630;text-decoration:none;display:inline-block}.bottom-back{margin-top:22px;padding:8px 12px;background:#eaf4f2;border-radius:6px}.top-back{margin:5px 0 0}.visual{border:1px solid var(--border);border-radius:9px;margin:20px 0;padding:17px;background:#fbfcfc}.visual-title{font-size:16px;font-weight:670}.visual svg{width:100%;height:auto;margin:8px auto 0;display:block;max-width:700px}.visual svg text{font-family:system-ui,sans-serif;font-size:12px;fill:#415867}.note{font-size:13px;color:var(--muted);margin:6px 0 0}.controls{display:flex;gap:18px;flex-wrap:wrap;align-items:center;margin-top:12px}.controls label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600}.controls input{accent-color:#0c807e;max-width:130px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metrics div{border:1px solid var(--border);border-radius:7px;padding:10px 12px;font-size:12px;color:var(--muted)}.metrics strong{display:block;font-size:22px;color:var(--ink)}#a-value{color:#b94349}#b-value{color:#a55b12}#power-value{color:#0c6767}footer{max-width:980px;margin:auto;padding:0 24px 30px;color:var(--muted);font-size:13px}@media(max-width:570px){.navgrid{grid-template-columns:1fr}.wrap{padding:13px}header{padding:32px 20px}.toolbar .inner{padding:8px 13px}.toolbar button{padding:6px 8px}.metrics div{padding:6px}.metrics strong{font-size:18px}th,td{padding:8px 6px}article{overflow-wrap:break-word}}@media print{body{background:white;font-size:11pt}.toolbar,.back,.controls{display:none}header{background:white;color:#183d46;padding:0}header h1,header p,.eyebrow{color:#183d46}.wrap{max-width:none;padding:0}nav,article{box-shadow:none;border:0;padding:0;margin:0 0 20px}article{break-before:page}details{break-inside:avoid}summary{list-style:none}.visual{break-inside:avoid}a{text-decoration:none;color:inherit}}
+</style></head><body><header><div class="inner"><div class="eyebrow">Pre-MFE Statistics · December 2026</div><h1>Final exam revision guide</h1><p>Complete exam solutions, derivations and follow-up questions for oral revision.</p></div></header><div class="toolbar"><div class="inner"><a href="#navigation">↑ Navigation</a><button id="expand">Expand answers</button><button id="collapse">Collapse answers</button><button id="print">Print / PDF</button></div></div><main class="wrap"><nav id="navigation" aria-label="Question navigation"><h2>Question navigation</h2><div class="navgrid"><a href="#q1">1. Sampling distributions</a><a href="#q2">2. Bivariate normal distribution</a><a href="#q3">3. MLE and Fisher information</a><a href="#q4">4. Uniform endpoint estimation</a><a href="#q5">5. Neyman–Pearson hypothesis testing</a><a href="#q6">6. Paired t-test</a><a href="#q7">7. Pearson chi-square independence test</a><a href="#q8">8. Normality testing</a><a href="#q9">9. Simple linear regression</a><a href="#q10">10. Multiple regression and joint F-test</a><a href="#cheat">Revision cheat sheet</a></div><p class="note">Select any question to jump to its solution. Click each follow-up question to reveal the answer. All follow-ups are suggested practice, not confirmed exam questions.</p></nav><article aria-labelledby="q1"><h1 id="q1">1. Sampling distributions</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mn>1</mn></msub><mo>,</mo><msub><mi>Z</mi><mn>2</mn></msub><mo>,</mo><msub><mi>Z</mi><mn>3</mn></msub><mo>,</mo><msub><mi>Z</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">Z_1,Z_2,Z_3,Z_4</annotation></semantics></math>
+be i.i.d.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(0,1)</annotation></semantics></math>.
+Identify the distributions of (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">Z_1^2+Z_2^2</annotation></semantics></math>,
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Z</mi><mn>1</mn></msub><mi>/</mi><msqrt><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>3</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>4</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">Z_1/\sqrt{(Z_2^2+Z_3^2+Z_4^2)/3}</annotation></semantics></math>
+and (c)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>3</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>4</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(Z_1^2+Z_2^2)/(Z_3^2+Z_4^2)</annotation></semantics></math>.
+Compute
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo>&gt;</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(Z_1^2+Z_2^2&gt;2)</annotation></semantics></math>
+and the median of (c).</p>
+</div>
+<h2 id="original-solution">Original solution</h2>
+<p><strong>Idea:</strong> Recognize the definitions of chi-square, t and
+F distributions. Independence of the components is essential.</p>
+<p><strong>(a)</strong> The sum of two independent squared standard
+normals is
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo>∼</mo><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup><mo>=</mo><mi>Γ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>Exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> Z_1^2+Z_2^2\sim\chi_2^2=\Gamma(1,1/2)=\operatorname{Exp}(1/2). </annotation></semantics></math>
+Gamma and exponential parameters here use the rate convention.</p>
+<p><strong>(b)</strong> The numerator is standard normal and independent
+of the chi-square in the denominator:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>Z</mi><mn>1</mn></msub><msqrt><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>3</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>4</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>3</mn></mrow></msqrt></mfrac><mo>∼</mo><msub><mi>t</mi><mn>3</mn></msub><mi>.</mi></mrow><annotation encoding="application/x-tex"> \frac{Z_1}{\sqrt{(Z_2^2+Z_3^2+Z_4^2)/3}}\sim t_3. </annotation></semantics></math></p>
+<p><strong>(c)</strong> Write the ratio as two independent chi-square
+variables divided by their respective degrees of freedom:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>3</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>4</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow></mfrac><mo>∼</mo><msub><mi>F</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex"> \frac{(Z_1^2+Z_2^2)/2}{(Z_3^2+Z_4^2)/2}\sim F_{2,2}. </annotation></semantics></math></p>
+<p><strong>Tail probability:</strong> Since the chi-square with two
+degrees of freedom is exponential,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo>&gt;</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mn>2</mn><mi>/</mi><mn>2</mn></mrow></msup><mo>=</mo><menclose notation="box"><mn>0.3679</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> P(Z_1^2+Z_2^2&gt;2)=e^{-2/2}=\boxed{0.3679}. </annotation></semantics></math></p>
+<p><strong>Median:</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>U</mi><mo>,</mo><mi>V</mi></mrow><annotation encoding="application/x-tex">U,V</annotation></semantics></math>
+be i.i.d.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">\chi_2^2</annotation></semantics></math>.
+By symmetry,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>U</mi><mo>≤</mo><mi>V</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">P(U\le V)=1/2</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>U</mi><mi>/</mi><mi>V</mi><mo>≤</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">P(U/V\le1)=1/2</annotation></semantics></math>.
+The median is <strong>1</strong>.</p>
+<h2 id="follow-up-questions">Follow-up questions</h2>
+<details>
+<summary>
+Q1: What are the mean and variance of the t-distribution in (b)?
+</summary>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><msub><mi>t</mi><mi>ν</mi></msub></mrow><annotation encoding="application/x-tex">T\sim t_\nu</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[T]=0</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\nu&gt;1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>ν</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ν</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{Var}(T)=\nu/(\nu-2)</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\nu&gt;2</annotation></semantics></math>.
+Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>T</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[T]=0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">\operatorname{Var}(T)=3</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q2: Does F(2,2) have a finite expectation?
+</summary>
+<p>No. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mrow><mi>m</mi><mo>,</mo><mi>n</mi></mrow></msub><annotation encoding="application/x-tex">F_{m,n}</annotation></semantics></math>,
+the expectation is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">n/(n-2)</annotation></semantics></math>
+when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n&gt;2</annotation></semantics></math>;
+otherwise it is infinite. A median can exist even when the mean does
+not.</p>
+</details>
+<details>
+<summary>
+Q3: Why does independence matter for Student’s t?
+</summary>
+<p>The definition requires the normal numerator to be independent of the
+chi-square denominator. For example,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mfrac><msub><mi>Z</mi><mn>1</mn></msub><msqrt><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>Z</mi><mn>1</mn><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>Z</mi><mn>2</mn><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow></msqrt></mfrac><mo stretchy="true" form="postfix">|</mo></mrow><mo>≤</mo><msqrt><mn>2</mn></msqrt><mi>.</mi></mrow><annotation encoding="application/x-tex"> \left|\frac{Z_1}{\sqrt{(Z_1^2+Z_2^2)/2}}\right|\le\sqrt2. </annotation></semantics></math>
+This cannot have a t-distribution, which has unbounded support.</p>
+</details>
+<details>
+<summary>
+Q4: If X follows F(m,n), what is the distribution of 1/X?
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo>∼</mo><msub><mi>F</mi><mrow><mi>n</mi><mo>,</mo><mi>m</mi></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex"> X^{-1}\sim F_{n,m}. </annotation></semantics></math>
+Consequently, an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mrow><mi>n</mi><mo>,</mo><mi>n</mi></mrow></msub><annotation encoding="application/x-tex">F_{n,n}</annotation></semantics></math>
+variable has median 1.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q2"><h1 id="q2">2. Bivariate normal distribution</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(X_1,X_2)</annotation></semantics></math>
+is bivariate normal with zero means,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>σ</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><mo>,</mo><msub><mi>σ</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn><mo>,</mo><mi>ρ</mi><mo>=</mo><mi>−</mi><mn>0.5</mn></mrow><annotation encoding="application/x-tex">\sigma_1=2,\sigma_2=1,\rho=-0.5</annotation></semantics></math>.
+(a) Find the distribution of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">X_1+2X_2</annotation></semantics></math>.
+(b) Find
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+such that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mi>a</mi><msub><mi>X</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">X_1+aX_2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>
+are independent.</p>
+</div>
+<h2 id="original-solution-1">Original solution</h2>
+<p><strong>Idea:</strong> Linear combinations of jointly normal
+variables are normal; zero covariance is equivalent to independence
+within a jointly normal vector.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>ρ</mi><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub><mo>=</mo><mi>−</mi><mn>1</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Cov}(X_1,X_2)=\rho\sigma_1\sigma_2=-1. </annotation></semantics></math></p>
+<p><strong>(a)</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[X_1+2X_2]=0</annotation></semantics></math>
+and
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Var}(X_1+2X_2)=4+4(1)+4(-1)=4. </annotation></semantics></math>
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>X</mi><mn>2</mn></msub><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></menclose><annotation encoding="application/x-tex">\boxed{X_1+2X_2\sim N(0,4)}</annotation></semantics></math>
+(variance parameter).</p>
+<p><strong>(b)</strong> Set the covariance equal to zero:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><mi>a</mi><msub><mi>X</mi><mn>2</mn></msub><mo>,</mo><msub><mi>X</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>1</mn><mo>+</mo><mi>a</mi><mo>=</mo><mn>0</mn><mo>⟹</mo><menclose notation="box"><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Cov}(X_1+aX_2,X_2)=-1+a=0\implies\boxed{a=1}. </annotation></semantics></math></p>
+<h2 id="follow-up-questions-1">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Does zero covariance always imply independence?
+</summary>
+<p>No. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X\sim N(0,1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>X</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">Y=X^2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>X</mi><mn>3</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\operatorname{Cov}(X,Y)=E[X^3]=0</annotation></semantics></math>
+although
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Y</mi><annotation encoding="application/x-tex">Y</annotation></semantics></math>
+is determined by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>.
+Joint normality is crucial.</p>
+</details>
+<details>
+<summary>
+Q2: Find a that minimizes the variance of the linear combination.
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><msup><mi>a</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn><mi>a</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>V</mi><mi>′</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>2</mn><mi>a</mi><mo>−</mo><mn>2</mn><mo>=</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> V(a)=4+a^2-2a,\quad V&#39;(a)=2a-2=0. </annotation></semantics></math>
+The minimum occurs at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=1</annotation></semantics></math>,
+with variance 3. The residual is orthogonal to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>;
+this is the principle behind linear projection and minimum-variance
+hedging.</p>
+</details>
+<details>
+<summary>
+Q3: Find the conditional distribution of X₁ given X₂ = x.
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>X</mi><mn>1</mn></msub><mo>∣</mo><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mi>x</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>ρ</mi><mfrac><msub><mi>σ</mi><mn>1</mn></msub><msub><mi>σ</mi><mn>2</mn></msub></mfrac><mi>x</mi><mo>=</mo><mi>−</mi><mi>x</mi><mo>,</mo><mspace width="1.0em"></mspace><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>∣</mo><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>ρ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>3</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> E[X_1\mid X_2=x]=\rho\frac{\sigma_1}{\sigma_2}x=-x,\quad
+\operatorname{Var}(X_1\mid X_2=x)=\sigma_1^2(1-\rho^2)=3. </annotation></semantics></math>
+Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>∣</mo><msub><mi>X</mi><mn>2</mn></msub><mo>=</mo><mi>x</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>x</mi><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X_1\mid X_2=x\sim N(-x,3)</annotation></semantics></math>.
+Alternatively,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>+</mo><msub><mi>X</mi><mn>2</mn></msub><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X_1+X_2\sim N(0,3)</annotation></semantics></math>
+independently of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>X</mi><mn>2</mn></msub><annotation encoding="application/x-tex">X_2</annotation></semantics></math>.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q3"><h1 id="q3">3. MLE and Fisher information</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">X_1,\ldots,X_n</annotation></semantics></math>
+be i.i.d. with density
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>θ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>θ</mi><msup><mi>x</mi><mrow><mi>θ</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">f_\theta(x)=\theta x^{\theta-1}</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>x</mi><mo>&lt;</mo><mn>1</mn><mo>,</mo><mi>θ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">0&lt;x&lt;1,\theta&gt;0</annotation></semantics></math>.
+Find the MLE, Fisher information and asymptotic normality.</p>
+</div>
+<h2 id="original-solution-2">Original solution</h2>
+<p><strong>Idea:</strong> Maximize the log-likelihood; the curvature of
+the log-likelihood gives Fisher information and determines the
+large-sample precision.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>θ</mi><mi>n</mi></msup><munderover><mo>∏</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mrow><mi>θ</mi><mo>−</mo><mn>1</mn></mrow></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mo>ℓ</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>n</mi><mo>log</mo><mi>θ</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><munder><mo>∑</mo><mi>i</mi></munder><mo>log</mo><msub><mi>x</mi><mi>i</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex"> L(\theta)=\theta^n\prod_{i=1}^n x_i^{\theta-1},\qquad
+\ell(\theta)=n\log\theta+(\theta-1)\sum_i\log x_i. </annotation></semantics></math>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mi>′</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>n</mi><mi>θ</mi></mfrac><mo>+</mo><munder><mo>∑</mo><mi>i</mi></munder><mo>log</mo><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mn>0</mn><mo>⟹</mo><menclose notation="box"><mrow><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>=</mo><mi>−</mi><mfrac><mi>n</mi><mrow><munder><mo>∑</mo><mi>i</mi></munder><mo>log</mo><msub><mi>X</mi><mi>i</mi></msub></mrow></mfrac></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> \ell&#39;(\theta)=\frac n\theta+\sum_i\log x_i=0\implies\boxed{\hat\theta=-\frac{n}{\sum_i\log X_i}}. </annotation></semantics></math>
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ℓ</mo><mi>″</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mi>n</mi><mi>/</mi><msup><mi>θ</mi><mn>2</mn></msup><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\ell&#39;&#39;(\theta)=-n/\theta^2&lt;0</annotation></semantics></math>,
+this is a maximum.</p>
+<p><strong>Fisher information per observation:</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><msub><mi>E</mi><mi>θ</mi></msub><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msup><mi>∂</mi><mn>2</mn></msup><mrow><mi>∂</mi><msup><mi>θ</mi><mn>2</mn></msup></mrow></mfrac><mo>log</mo><msub><mi>f</mi><mi>θ</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><menclose notation="box"><mfrac><mn>1</mn><msup><mi>θ</mi><mn>2</mn></msup></mfrac></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> I(\theta)=-E_\theta\left[\frac{\partial^2}{\partial\theta^2}\log f_\theta(X)\right]=\boxed{\frac1{\theta^2}}. </annotation></semantics></math>
+The total information is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>n</mi><mi>/</mi><msup><mi>θ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">nI(\theta)=n/\theta^2</annotation></semantics></math>.</p>
+<p><strong>Asymptotic normality:</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>−</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mover><mo>→</mo><mi>d</mi></mover><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msup><mi>θ</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>≈</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>,</mo><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \sqrt n(\hat\theta-\theta)\xrightarrow{d}N(0,\theta^2),\qquad
+\hat\theta\approx N(\theta,\theta^2/n). </annotation></semantics></math></p>
+<h2 id="follow-up-questions-2">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Can you transform X into a familiar distribution?
+</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><mi>−</mi><mo>log</mo><mi>X</mi></mrow><annotation encoding="application/x-tex">Y=-\log X</annotation></semantics></math>.
+For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">y\ge0</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo>&gt;</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>&lt;</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>y</mi></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>θ</mi></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>θ</mi><mi>y</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex"> P(Y&gt;y)=P(X&lt;e^{-y})=(e^{-y})^\theta=e^{-\theta y}. </annotation></semantics></math>
+Thus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>∼</mo><mo>Exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Y\sim\operatorname{Exp}(\theta)</annotation></semantics></math>,
+reducing the problem to the exponential-rate MLE.</p>
+</details>
+<details>
+<summary>
+Q2: Is the MLE unbiased? Correct it if necessary.
+</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>−</mi><msub><mo>∑</mo><mi>i</mi></msub><mo>log</mo><msub><mi>X</mi><mi>i</mi></msub><mo>∼</mo><mi>Γ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>,</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T=-\sum_i\log X_i\sim\Gamma(n,\theta)</annotation></semantics></math>
+(rate). For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>T</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mfrac><mi>θ</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mfrac><mrow><mi>n</mi><mi>θ</mi></mrow><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> E[T^{-1}]=\frac\theta{n-1},\quad E[\hat\theta]=\frac{n\theta}{n-1}. </annotation></semantics></math>
+It is upward biased;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>θ</mi><mo accent="true">̃</mo></mover><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\tilde\theta=(n-1)/T</annotation></semantics></math>
+is unbiased.</p>
+</details>
+<details>
+<summary>
+Q3: What is the exact variance?
+</summary>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">n&gt;2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>T</mi><mrow><mi>−</mi><mn>2</mn></mrow></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">E[T^{-2}]=\theta^2/[(n-1)(n-2)]</annotation></semantics></math>.
+Hence
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><msup><mi>n</mi><mn>2</mn></msup><msup><mi>θ</mi><mn>2</mn></msup></mrow><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Var}(\hat\theta)=\frac{n^2\theta^2}{(n-1)^2(n-2)}. </annotation></semantics></math>
+This is asymptotically equivalent to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">\theta^2/n</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q4: Construct an asymptotic 95% confidence interval.
+</summary>
+<p>Estimate the standard error by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\hat\theta/\sqrt n</annotation></semantics></math>.
+The Wald interval is
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mo>±</mo><mn>1.96</mn><mfrac><mover><mi>θ</mi><mo accent="true">̂</mo></mover><msqrt><mi>n</mi></msqrt></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> \hat\theta\pm1.96\frac{\hat\theta}{\sqrt n}. </annotation></semantics></math></p>
+</details>
+<details>
+<summary>
+Q5: Construct an exact 95% confidence interval.
+</summary>
+<p>Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>θ</mi><mi>T</mi><mo>∼</mo><msubsup><mi>χ</mi><mrow><mn>2</mn><mi>n</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">2\theta T\sim\chi^2_{2n}</annotation></semantics></math>,
+invert the probability statement for the central 95%:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">[</mo><mfrac><msubsup><mi>χ</mi><mrow><mn>2</mn><mi>n</mi><mo>;</mo><mn>0.025</mn></mrow><mn>2</mn></msubsup><mrow><mn>2</mn><mi>T</mi></mrow></mfrac><mo>,</mo><mfrac><msubsup><mi>χ</mi><mrow><mn>2</mn><mi>n</mi><mo>;</mo><mn>0.975</mn></mrow><mn>2</mn></msubsup><mrow><mn>2</mn><mi>T</mi></mrow></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \left[\frac{\chi^2_{2n;0.025}}{2T},\frac{\chi^2_{2n;0.975}}{2T}\right]. </annotation></semantics></math>
+Quantiles throughout this guide are lower-tail quantiles.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q4"><h1 id="q4">4. Uniform endpoint estimation</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mi>i</mi></msub><mover><mo>∼</mo><mrow><mi>i</mi><mi>i</mi><mi>d</mi></mrow></mover><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X_i\overset{iid}{\sim}U(0,\theta)</annotation></semantics></math>.
+Find the method-of-moments estimator and MLE. Correct any bias in the
+MLE and compare the variances of the two unbiased estimators.</p>
+</div>
+<h2 id="original-solution-3">Original solution</h2>
+<p><strong>Idea:</strong> The mean supplies a moment estimator, while
+the largest observation contains especially useful information about the
+endpoint.</p>
+<p><strong>Method of moments:</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>θ</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">E[X]=\theta/2</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mrow><mi>M</mi><mi>O</mi><mi>M</mi></mrow></msub><mo>=</mo><mn>2</mn><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow></menclose><annotation encoding="application/x-tex">\boxed{\hat\theta_{MOM}=2\bar X}</annotation></semantics></math>.
+It is unbiased.</p>
+<p><strong>Maximum likelihood:</strong> Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><msub><mi>X</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></msub><mo>=</mo><msub><mo>max</mo><mi>i</mi></msub><msub><mi>X</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">M=X_{(n)}=\max_iX_i</annotation></semantics></math>.
+Using the conventional endpoint density,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>θ</mi><mrow><mi>−</mi><mi>n</mi></mrow></msup><msub><mn>𝟏</mn><mrow><mo stretchy="false" form="prefix">{</mo><mi>θ</mi><mo>≥</mo><mi>M</mi><mo stretchy="false" form="postfix">}</mo></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex"> L(\theta)=\theta^{-n}\mathbf1_{\{\theta\ge M\}}. </annotation></semantics></math>
+This decreases as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+increases over the admissible region, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><menclose notation="box"><mrow><msub><mover><mi>θ</mi><mo accent="true">̂</mo></mover><mrow><mi>M</mi><mi>L</mi><mi>E</mi></mrow></msub><mo>=</mo><mi>M</mi></mrow></menclose><annotation encoding="application/x-tex">\boxed{\hat\theta_{MLE}=M}</annotation></semantics></math>.
+With strictly open support the supremum occurs as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+decreases to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>;
+the usual endpoint convention gives the MLE.</p>
+<p><strong>Bias correction:</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mi>M</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mn>1</mn></msub><mo>≤</mo><mi>m</mi><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mi>n</mi></msub><mo>≤</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mi>/</mi><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>f</mi><mi>M</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>n</mi><msup><mi>m</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><msup><mi>θ</mi><mi>n</mi></msup></mfrac><mo>,</mo><mspace width="1.0em"></mspace><mn>0</mn><mo>&lt;</mo><mi>m</mi><mo>&lt;</mo><mi>θ</mi><mi>.</mi></mrow><annotation encoding="application/x-tex"> F_M(m)=P(X_1\le m,\ldots,X_n\le m)=(m/\theta)^n,\qquad
+f_M(m)=\frac{nm^{n-1}}{\theta^n},\quad 0&lt;m&lt;\theta. </annotation></semantics></math>
+Integration gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>M</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>n</mi><mi>θ</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E[M]=n\theta/(n+1)</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>M</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>n</mi><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E[M^2]=n\theta^2/(n+2)</annotation></semantics></math>.
+The MLE is downward biased, and the unbiased correction is
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><menclose notation="box"><mrow><mover><mi>θ</mi><mo accent="true">̃</mo></mover><mo>=</mo><mfrac><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></mfrac><mi>M</mi></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> \boxed{\tilde\theta=\frac{n+1}{n}M}. </annotation></semantics></math></p>
+<p><strong>Variance comparison:</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>4</mn><mfrac><msup><mi>θ</mi><mn>2</mn></msup><mrow><mn>12</mn><mi>n</mi></mrow></mfrac><mo>=</mo><mfrac><msup><mi>θ</mi><mn>2</mn></msup><mrow><mn>3</mn><mi>n</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Var}(2\bar X)=4\frac{\theta^2}{12n}=\frac{\theta^2}{3n}. </annotation></semantics></math>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mi>n</mi><msup><mi>θ</mi><mn>2</mn></msup></mrow><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>θ</mi><mo accent="true">̃</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><msup><mi>θ</mi><mn>2</mn></msup><mrow><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Var}(M)=\frac{n\theta^2}{(n+1)^2(n+2)},\qquad
+\operatorname{Var}(\tilde\theta)=\frac{\theta^2}{n(n+2)}. </annotation></semantics></math>
+The corrected MLE has lower variance for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n&gt;1</annotation></semantics></math>
+(equal when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n=1</annotation></semantics></math>).</p>
+<h2 id="follow-up-questions-3">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Why can’t you simply differentiate the log-likelihood and set it to
+zero?
+</summary>
+<p>The maximum occurs at the boundary of the feasible parameter space,
+not an interior stationary point.</p>
+</details>
+<details>
+<summary>
+Q2: Does standard MLE asymptotic normality apply?
+</summary>
+<p>No. The support depends on the parameter, violating standard
+regularity conditions. The corrected MLE’s variance is order
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/n^2</annotation></semantics></math>,
+rather than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q3: Prove consistency of M.
+</summary>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>ϵ</mi><mo>&lt;</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">0&lt;\epsilon&lt;\theta</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">|</mo><mi>M</mi><mo>−</mo><mi>θ</mi><mo stretchy="true" form="postfix">|</mo></mrow><mo>&gt;</mo><mi>ϵ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>M</mi><mo>&lt;</mo><mi>θ</mi><mo>−</mo><mi>ϵ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ϵ</mi><mi>/</mi><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup><mo>→</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> P(|M-\theta|&gt;\epsilon)=P(M&lt;\theta-\epsilon)=(1-\epsilon/\theta)^n\to0. </annotation></semantics></math>
+Therefore
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mover><mo>→</mo><mi>p</mi></mover><mi>θ</mi></mrow><annotation encoding="application/x-tex">M\xrightarrow{p}\theta</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q4: What is the limiting distribution of the scaled endpoint error?
+</summary>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>≥</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">t\ge0</annotation></semantics></math>
+and large enough
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mi>θ</mi></mfrac><mo>&gt;</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>t</mi><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup><mo>→</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>t</mi></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex"> P\left(\frac{n(\theta-M)}\theta&gt;t\right)=(1-t/n)^n\to e^{-t}. </annotation></semantics></math>
+Hence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo>−</mo><mi>M</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>θ</mi><mover><mo>→</mo><mi>d</mi></mover><mo>Exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">n(\theta-M)/\theta\xrightarrow{d}\operatorname{Exp}(1)</annotation></semantics></math>,
+illustrating a faster-than-root-n, nonnormal limit.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q5"><h1 id="q5">5. Neyman–Pearson hypothesis testing</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>X</mi><mn>1</mn></msub><mo>,</mo><mi>…</mi><mo>,</mo><msub><mi>X</mi><mn>16</mn></msub><mover><mo>∼</mo><mrow><mi>i</mi><mi>i</mi><mi>d</mi></mrow></mover><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">X_1,\ldots,X_{16}\overset{iid}{\sim}N(\mu,1)</annotation></semantics></math>.
+Test
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_1:\mu=0</annotation></semantics></math>
+against
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>2</mn></msub><mo>:</mo><mi>μ</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">H_2:\mu=0.5</annotation></semantics></math>
+with type-I error
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mn>1</mn></msub><mo>=</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">\alpha_1=0.05</annotation></semantics></math>.
+Find the most powerful test, type-II error and power.</p>
+</div>
+<h2 id="original-solution-4">Original solution</h2>
+<p><strong>Idea:</strong> A type-I error budget fixes the rejection
+cutoff using the null distribution. Evaluate the probability of missing
+the alternative using the <em>other</em> distribution.</p>
+<p><strong>Step 1. Likelihood ratio (classical Neyman–Pearson
+lemma).</strong> The most powerful test rejects
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+when
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>&gt;</mo><mi>k</mi><mo>,</mo></mrow><annotation encoding="application/x-tex"> \frac{L(0.5)}{L(0)}&gt;k, </annotation></semantics></math>
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k&gt;0</annotation></semantics></math>
+is chosen to make the type-I error 0.05.</p>
+<p>For an independent normal sample with variance 1,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mi>n</mi><mi>/</mi><mn>2</mn></mrow></msup><mo>exp</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mi>μ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> L(\mu)=(2\pi)^{-n/2}\exp\left[-\frac12\sum_{i=1}^n(X_i-\mu)^2\right]. </annotation></semantics></math></p>
+<p>Take the ratio of the two likelihoods:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mo>exp</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mfrac><mn>1</mn><mn>2</mn></mfrac><munder><mo>∑</mo><mi>i</mi></munder><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>−</mo><msubsup><mi>X</mi><mi>i</mi><mn>2</mn></msubsup><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \frac{L(0.5)}{L(0)}=\exp\left[-\frac12\sum_i\big((X_i-0.5)^2-X_i^2\big)\right]. </annotation></semantics></math></p>
+<p>Expanding the square gives
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mo>exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>X</mi><mi>i</mi></msub><mo>−</mo><mfrac><mi>n</mi><mn>8</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>exp</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>8</mn><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \frac{L(0.5)}{L(0)}=\exp\left(\frac12\sum_iX_i-\frac n8\right)=\exp(8\bar X-2). </annotation></semantics></math></p>
+<p>This likelihood ratio is strictly increasing in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mi>X</mi><mo accent="true">‾</mo></mover><annotation encoding="application/x-tex">\bar X</annotation></semantics></math>.
+Therefore, the classical rejection rule
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mn>8</mn><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>−</mo><mn>2</mn></mrow></msup><mo>&gt;</mo><mi>k</mi></mrow><annotation encoding="application/x-tex"> e^{8\bar X-2}&gt;k </annotation></semantics></math>
+is equivalent to
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mfrac><mrow><mo>log</mo><mi>k</mi><mo>+</mo><mn>2</mn></mrow><mn>8</mn></mfrac><mo>=</mo><mi>c</mi><mi>.</mi></mrow><annotation encoding="application/x-tex"> \bar X&gt;\frac{\log k+2}{8}=c. </annotation></semantics></math></p>
+<p>Thus the most powerful test rejects
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>
+if
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">\bar X&gt;c</annotation></semantics></math>.
+The logarithm is used only to simplify the inequality; the test is
+defined using the likelihood ratio itself. Equivalently, one can reject
+for small values of the reciprocal ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>L</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L(0)/L(0.5)</annotation></semantics></math>.</p>
+<p><strong>Step 2. Critical value.</strong> Under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>16</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(0,1/16)</annotation></semantics></math>.
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>&gt;</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.05</mn><mo>⟹</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>&gt;</mo><mn>4</mn><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.05</mn><mo>⟹</mo><menclose notation="box"><mrow><mi>c</mi><mo>=</mo><mn>1.64485</mn><mi>/</mi><mn>4</mn><mo>≈</mo><mn>0.4112</mn></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> P_1(\bar X&gt;c)=0.05\implies P(Z&gt;4c)=0.05\implies\boxed{c=1.64485/4\approx0.4112}. </annotation></semantics></math></p>
+<p><strong>Step 3. Type-II error.</strong> Under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>2</mn></msub><annotation encoding="application/x-tex">H_2</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>1</mn><mi>/</mi><mn>16</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\bar X\sim N(0.5,1/16)</annotation></semantics></math>.
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mn>2</mn></msub><mo>=</mo><msub><mi>P</mi><mn>2</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>X</mi><mo accent="true">‾</mo></mover><mo>≤</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>0.4112</mn><mo>−</mo><mn>0.5</mn></mrow><mn>0.25</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><menclose notation="box"><mn>0.3612</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> \alpha_2=P_2(\bar X\le c)=\Phi\left(\frac{0.4112-0.5}{0.25}\right)\approx\boxed{0.3612}. </annotation></semantics></math></p>
+<p><strong>Step 4. Power.</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><msub><mi>α</mi><mn>2</mn></msub><mo>≈</mo><menclose notation="box"><mn>0.6388</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> 1-\alpha_2\approx\boxed{0.6388}. </annotation></semantics></math></p>
+<div id="np-widget" class="visual">
+<div class="visual-title">
+Critical value, errors and power
+</div>
+<div class="controls">
+<label>Significance level
+<select id="alpha"><option value="0.01">1%</option><option selected value="0.05">5%</option><option value="0.10">10%</option></select></label><label>Sample
+size <input id="n" type="range" min="4" max="100" value="16">
+<output id="n-value">
+16
+</output>
+</label>
+</div>
+<svg id="np-chart" role="img" aria-label="Null and alternative distributions with shaded type-I and type-II errors" viewBox="0 0 660 250">
+</svg>
+<div class="metrics">
+<div>
+Type-I error<strong id="a-value">5%</strong>
+</div>
+<div>
+Type-II error<strong id="b-value">36.12%</strong>
+</div>
+<div>
+Power<strong id="power-value">63.88%</strong>
+</div>
+</div>
+<p class="note">
+Orange: fail to reject under H₂. Red: reject under H₁. The dashed line
+is the critical value. Both curves have equal variance for each chosen
+sample size.
+</p>
+</div>
+<h2 id="follow-up-questions-4">Follow-up questions</h2>
+<details>
+<summary>
+Q1: State the Neyman–Pearson lemma.
+</summary>
+<p>For a simple null against a simple alternative, a likelihood-ratio
+test is most powerful among tests with a prescribed size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>
+(randomize at the boundary if needed). Equivalently it minimizes type-II
+error subject to the type-I error constraint.</p>
+</details>
+<details>
+<summary>
+Q2: What happens when the significance level decreases?
+</summary>
+<p>At fixed sample size here: the critical value rises; rejection
+becomes harder, type-I error decreases, type-II error increases, and
+power decreases.</p>
+</details>
+<details>
+<summary>
+Q3: Suppose the observed sample mean is 0.45. What is the p-value?
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>z</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><mn>0.45</mn><mi>/</mi><mn>0.25</mn><mo>=</mo><mn>1.8</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>p</mi><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo>≥</mo><mn>1.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0359</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> z_{obs}=0.45/0.25=1.8,\qquad p=P_1(Z\ge1.8)=1-\Phi(1.8)=0.0359. </annotation></semantics></math>
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p&lt;0.05</annotation></semantics></math>,
+reject
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>1</mn></msub><annotation encoding="application/x-tex">H_1</annotation></semantics></math>.
+A two-sided test would instead use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.8</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.0719</mn></mrow><annotation encoding="application/x-tex">2(1-\Phi(1.8))=0.0719</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q4: How large must n be for at least 80% power with 5% significance?
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mfrac><mn>1.645</mn><msqrt><mi>n</mi></msqrt></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>α</mi><mn>2</mn></msub><mo>=</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1.645</mn><mo>−</mo><mn>0.5</mn><msqrt><mi>n</mi></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> c=\frac{1.645}{\sqrt n},\qquad \alpha_2=\Phi(1.645-0.5\sqrt n). </annotation></semantics></math>
+Require
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mn>2</mn></msub><mo>≤</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">\alpha_2\le0.2</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>Φ</mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>0.8416</mn></mrow><annotation encoding="application/x-tex">\Phi^{-1}(0.2)=-0.8416</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.645</mn><mo>−</mo><mn>0.5</mn><msqrt><mi>n</mi></msqrt><mo>≤</mo><mi>−</mi><mn>0.8416</mn><mo>⟹</mo><mi>n</mi><mo>≥</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>1.645</mn><mo>+</mo><mn>0.8416</mn></mrow><mn>0.5</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>≈</mo><mn>24.73</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> 1.645-0.5\sqrt n\le-0.8416\implies n\ge\left(\frac{1.645+0.8416}{0.5}\right)^2\approx24.73. </annotation></semantics></math>
+The minimum integer sample size is 25.</p>
+</details>
+<details>
+<summary>
+Q5: What is the difference between the p-value and significance level?
+</summary>
+<p>The significance level is set before observing data and controls the
+type-I error. The p-value is the null probability of a statistic at
+least as extreme as the observed statistic in the direction specified by
+the test. Reject when
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>≤</mo><mi>α</mi></mrow><annotation encoding="application/x-tex">p\le\alpha</annotation></semantics></math>.
+Neither quantity is the probability the null hypothesis is true.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q6"><h1 id="q6">6. Paired t-test</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>Two trading strategies are run on the same 25 days. Their daily
+return differences (A minus B) have sample mean 0.10% and sample
+standard deviation 0.25%. At 5%, is there evidence the mean returns
+differ? Why prefer the paired test?</p>
+</div>
+<h2 id="original-solution-5">Original solution</h2>
+<p><strong>Idea:</strong> Reduce paired data to a one-sample test on
+differences. Common market movements can cancel.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>μ</mi><mi>D</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>H</mi><mi>A</mi></msub><mo>:</mo><msub><mi>μ</mi><mi>D</mi></msub><mo>≠</mo><mn>0</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> H_0:\mu_D=0,\qquad H_A:\mu_D\ne0. </annotation></semantics></math>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mfrac><mover><mi>D</mi><mo accent="true">‾</mo></mover><mrow><msub><mi>s</mi><mi>D</mi></msub><mi>/</mi><msqrt><mi>n</mi></msqrt></mrow></mfrac><mo>=</mo><mfrac><mn>0.10</mn><mrow><mn>0.25</mn><mi>/</mi><mn>5</mn></mrow></mfrac><mo>=</mo><menclose notation="box"><mn>2</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> T=\frac{\bar D}{s_D/\sqrt n}=\frac{0.10}{0.25/5}=\boxed{2}. </annotation></semantics></math>
+Under the null and independent normal daily differences,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>∼</mo><msub><mi>t</mi><mn>24</mn></msub></mrow><annotation encoding="application/x-tex">T\sim t_{24}</annotation></semantics></math>.
+The two-sided critical value is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>24</mn><mo>;</mo><mn>0.975</mn></mrow></msub><mo>=</mo><mn>2.064</mn></mrow><annotation encoding="application/x-tex">t_{24;0.975}=2.064</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mn>2</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>&lt;</mo><mn>2.064</mn></mrow><annotation encoding="application/x-tex">|2|&lt;2.064</annotation></semantics></math>,
+<strong>fail to reject</strong> at 5%. The p-value is approximately
+0.0569.</p>
+<p><strong>Why paired?</strong> Returns on the same day may be
+correlated:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Var</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>−</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msubsup><mi>σ</mi><mi>A</mi><mn>2</mn></msubsup><mo>+</mo><msubsup><mi>σ</mi><mi>B</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Var}(A-B)=\sigma_A^2+\sigma_B^2-2\operatorname{Cov}(A,B). </annotation></semantics></math>
+Positive covariance lowers the variance of the difference. An unpaired
+test ignores within-day dependence; a paired test accounts for it.</p>
+<h2 id="follow-up-questions-5">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Construct a 95% confidence interval.
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.10</mn><mi>%</mi><mo>±</mo><mn>2.064</mn><mfrac><mrow><mn>0.25</mn><mi>%</mi></mrow><mn>5</mn></mfrac><mo>=</mo><mrow><mo stretchy="true" form="prefix">[</mo><mi>−</mi><mn>0.0032</mn><mi>%</mi><mo>,</mo><mn>0.2032</mn><mi>%</mi><mo stretchy="true" form="postfix">]</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> 0.10\%\pm2.064\frac{0.25\%}{5}=[-0.0032\%,0.2032\%]. </annotation></semantics></math>
+Zero is inside the interval, consistent with the two-sided test.</p>
+</details>
+<details>
+<summary>
+Q2: What if the alternative is that A outperforms B?
+</summary>
+<p>For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>A</mi></msub><mo>:</mo><msub><mi>μ</mi><mi>D</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_A:\mu_D&gt;0</annotation></semantics></math>,
+the critical value is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>24</mn><mo>;</mo><mn>0.95</mn></mrow></msub><mo>=</mo><mn>1.711</mn></mrow><annotation encoding="application/x-tex">t_{24;0.95}=1.711</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>&gt;</mo><mn>1.711</mn></mrow><annotation encoding="application/x-tex">2&gt;1.711</annotation></semantics></math>,
+reject; the one-sided p-value is about 0.0285. Specify the direction
+before looking at the data.</p>
+</details>
+<details>
+<summary>
+Q3: Is pairing always more powerful?
+</summary>
+<p>No. Its variance advantage depends on covariance; negative covariance
+increases the difference variance. Pairing still correctly represents
+the design.</p>
+</details>
+<details>
+<summary>
+Q4: Why use t instead of z?
+</summary>
+<p>The population standard deviation is unknown and estimated with the
+sample standard deviation. The t-distribution accounts for this
+additional uncertainty under normality.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q7"><h1 id="q7">7. Pearson chi-square independence test</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>For 200 trading days, the observed counts of up and down moves are
+shown below. Test independence at the 5% level; give the test, degrees
+of freedom and conclusion.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Observed</th>
+<th style="text-align: right;">B up</th>
+<th style="text-align: right;">B down</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A up</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="even">
+<td>A down</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">200</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="original-solution-6">Original solution</h2>
+<p><strong>Idea:</strong> Compare observed joint counts with the counts
+implied by independence, keeping the marginal proportions.</p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>:
+the directions of stocks A and B are independent. Under
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">row total</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">column total</mtext><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mi>n</mi></mfrac><mo>=</mo><mfrac><mrow><mn>100</mn><mo>×</mo><mn>100</mn></mrow><mn>200</mn></mfrac><mo>=</mo><mn>50</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> E_{ij}=\frac{(\text{row total})(\text{column total})}{n}=\frac{100\times100}{200}=50. </annotation></semantics></math></p>
+<table>
+<thead>
+<tr class="header">
+<th>Expected under H₀</th>
+<th style="text-align: right;">B up</th>
+<th style="text-align: right;">B down</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A up</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+</tr>
+<tr class="even">
+<td>A down</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+</tr>
+</tbody>
+</table>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><munder><mo>∑</mo><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></munder><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>O</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>−</mo><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mfrac><mo>=</mo><mn>4</mn><mfrac><msup><mn>20</mn><mn>2</mn></msup><mn>50</mn></mfrac><mo>=</mo><menclose notation="box"><mn>32</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> Q=\sum_{i,j}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}=4\frac{20^2}{50}=\boxed{32}. </annotation></semantics></math>
+Degrees of freedom:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">(r-1)(c-1)=1</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>32</mn><mo>&gt;</mo><msubsup><mi>χ</mi><mrow><mn>1</mn><mo>;</mo><mn>0.95</mn></mrow><mn>2</mn></msubsup><mo>=</mo><mn>3.841</mn></mrow><annotation encoding="application/x-tex">32&gt;\chi^2_{1;0.95}=3.841</annotation></semantics></math>,
+<strong>reject independence</strong>. There is strong evidence of
+association assuming independent daily pairs.</p>
+<h2 id="follow-up-questions-6">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Why is there just one degree of freedom?
+</summary>
+<p>With both row totals and column totals fixed, one cell determines the
+other three. Generally there are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">(r-1)(c-1)</annotation></semantics></math>
+free cells.</p>
+</details>
+<details>
+<summary>
+Q2: Independence test vs. goodness-of-fit test?
+</summary>
+<p>Independence tests association between two categorical variables.
+Goodness of fit tests agreement with a specified distribution. Both use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>∑</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>O</mi><mo>−</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>/</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\sum(O-E)^2/E</annotation></semantics></math>,
+but expected counts and degrees of freedom differ. For goodness of fit
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+categories and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+estimated parameters, degrees of freedom are usually
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>−</mo><mn>1</mn><mo>−</mo><mi>p</mi></mrow><annotation encoding="application/x-tex">k-1-p</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q3: What is the correlation between the two directional indicators?
+</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi><mo>=</mo><msub><mn>𝟏</mn><mrow><mo stretchy="false" form="prefix">{</mo><mi>A</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> up</mtext></mrow><mo stretchy="false" form="postfix">}</mo></mrow></msub></mrow><annotation encoding="application/x-tex">X=\mathbf1_{\{A\text{ up}\}}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msub><mn>𝟏</mn><mrow><mo stretchy="false" form="prefix">{</mo><mi>B</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> up</mtext></mrow><mo stretchy="false" form="postfix">}</mo></mrow></msub></mrow><annotation encoding="application/x-tex">Y=\mathbf1_{\{B\text{ up}\}}</annotation></semantics></math>.
+Then
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>Y</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">E[X]=E[Y]=0.5</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>X</mi><mi>Y</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0.35</mn></mrow><annotation encoding="application/x-tex">E[XY]=0.35</annotation></semantics></math>,
+and
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.35</mn><mo>−</mo><mn>0.25</mn><mo>=</mo><mn>0.10</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>ρ</mi><mo>=</mo><mfrac><mn>0.10</mn><msqrt><mrow><mn>0.25</mn><mo>⋅</mo><mn>0.25</mn></mrow></msqrt></mfrac><mo>=</mo><mn>0.4</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Cov}(X,Y)=0.35-0.25=0.10,\qquad
+\rho=\frac{0.10}{\sqrt{0.25\cdot0.25}}=0.4. </annotation></semantics></math>
+This is not necessarily the correlation between the actual returns.</p>
+</details>
+<details>
+<summary>
+Q4: What assumptions does Pearson’s test require?
+</summary>
+<p>Independent observations and sufficiently large expected cell counts
+for the asymptotic chi-square approximation (at least 5 per cell is a
+common rule of thumb).</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q8"><h1 id="q8">8. Normality testing</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>The normal QQ plot of 1,000 daily returns is S-shaped, below the line
+on the left and above it on the right. Sample skewness is 0.1 and
+kurtosis is 6. Interpret the plot, compute Jarque–Bera and conclude.
+Name two other normality tests and their ideas.</p>
+</div>
+<h2 id="original-solution-7">Original solution</h2>
+<p><strong>Idea:</strong> QQ plots compare the entire empirical
+distribution to a normal reference. Jarque–Bera measures discrepancies
+in skewness and kurtosis.</p>
+<div class="visual">
+<div class="visual-title">
+Illustrative normal QQ plot
+</div>
+<svg viewBox="0 0 570 300" role="img" aria-label="QQ plot with heavier tails: left below reference, right above reference">
+<line x1="60" y1="250" x2="535" y2="250" stroke="#94a3b8"/>
+<line x1="60" y1="250" x2="60" y2="20" stroke="#94a3b8"/>
+<line x1="83" y1="222" x2="505" y2="49" stroke="#64748b" stroke-dasharray="6 5"/>
+<g id="qq-points" fill="#0c807e"></g>
+<text x="295" y="280" text-anchor="middle">Theoretical normal
+quantiles</text>
+<text x="20" y="140" transform="rotate(-90 20 140)" text-anchor="middle">Sample
+quantiles</text> <text x="95" y="242" font-size="12">Heavy left
+tail</text> <text x="408" y="25" font-size="12">Heavy right tail</text>
+</svg>
+<p class="note">
+Schematic, not the actual return data.
+</p>
+</div>
+<p>The left tail below the line and right tail above the line indicate
+heavier tails than normal. Small skewness suggests near symmetry;
+kurtosis 6 means excess kurtosis 3.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mfrac><mi>n</mi><mn>6</mn></mfrac><mrow><mo stretchy="true" form="prefix">[</mo><msup><mi>S</mi><mn>2</mn></msup><mo>+</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo>−</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mn>4</mn></mfrac><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mfrac><mn>1000</mn><mn>6</mn></mfrac><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.01</mn><mo>+</mo><mn>2.25</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><menclose notation="box"><mn>376.67</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> JB=\frac n6\left[S^2+\frac{(K-3)^2}{4}\right]=\frac{1000}{6}(0.01+2.25)=\boxed{376.67}. </annotation></semantics></math>
+Under the usual i.i.d. normal null,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mover><mo>→</mo><mi>d</mi></mover><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">JB\xrightarrow{d}\chi_2^2</annotation></semantics></math>.
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>376.67</mn><mo>≫</mo><mn>5.991</mn></mrow><annotation encoding="application/x-tex">376.67\gg5.991</annotation></semantics></math>,
+<strong>strongly reject normality</strong>.</p>
+<p><strong>Two alternative tests:</strong></p>
+<ul>
+<li><strong>Shapiro–Wilk (SW):</strong> Checks how closely the ordered sample
+values agree with the order statistics expected from a normal distribution.
+A small W indicates departure from normality.</li>
+<li><strong>Kolmogorov–Smirnov (KS):</strong> Measures the maximum absolute
+difference between the empirical CDF and the hypothesized normal CDF.
+A large difference indicates departure from normality. If the normal mean
+and variance are estimated from the same sample, use a Lilliefors correction
+or an appropriately calibrated test.</li>
+</ul>
+<h2 id="follow-up-questions-7">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Why does JB have two degrees of freedom?
+</summary>
+<p>Under the i.i.d. normal null, skewness and excess kurtosis are
+asymptotically independent and
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mrow><mi>n</mi><mi>/</mi><mn>6</mn></mrow></msqrt><mspace width="0.167em"></mspace><mi>S</mi><mover><mo>→</mo><mi>d</mi></mover><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msqrt><mrow><mi>n</mi><mi>/</mi><mn>24</mn></mrow></msqrt><mrow><mo stretchy="true" form="prefix">(</mo><mi>K</mi><mo>−</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mover><mo>→</mo><mi>d</mi></mover><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex"> \sqrt{n/6}\,S\xrightarrow{d}N(0,1),\qquad
+\sqrt{n/24}(K-3)\xrightarrow{d}N(0,1). </annotation></semantics></math>
+The sum of the squares of these two standardized quantities converges to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">\chi_2^2</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q2: If skewness is 0 and kurtosis is 3, must the distribution be normal?
+</summary>
+<p>No. These moments are necessary but not sufficient. JB cannot
+consistently detect every possible nonnormal distribution.</p>
+</details>
+<details>
+<summary>
+Q3: What distribution might better describe the returns?
+</summary>
+<p>A Student’s t-distribution is symmetric and heavier-tailed. For
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">\nu&gt;4</annotation></semantics></math>,
+its kurtosis is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mo>+</mo><mn>6</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>ν</mi><mo>−</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">3+6/(\nu-4)</annotation></semantics></math>.
+Matching
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">K=6</annotation></semantics></math>
+gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mn>6</mn></mrow><annotation encoding="application/x-tex">\nu=6</annotation></semantics></math>.
+This is a moment-matching estimate, not a maximum likelihood
+estimate.</p>
+</details>
+<details>
+<summary>
+Q4: Can the CLT still apply if returns are nonnormal?
+</summary>
+<p>Yes, if appropriate independence (or suitable weak dependence) and
+finite-variance assumptions hold. However, the exact finite-sample t,
+chi-square and F distributions generally no longer hold without
+normality.</p>
+</details>
+<details>
+<summary>
+Q5: How does a normal QQ plot look for lighter tails?
+</summary>
+<p>The tail departures reverse: the left tail lies above the line and
+the right tail below it.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q9"><h1 id="q9">9. Simple linear regression</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>A simple regression
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>i</mi></msub><mo>=</mo><msub><mi>β</mi><mn>1</mn></msub><mo>+</mo><msub><mi>β</mi><mn>2</mn></msub><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><msub><mi>ϵ</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">y_i=\beta_1+\beta_2x_i+\epsilon_i</annotation></semantics></math>
+on
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>22</mn></mrow><annotation encoding="application/x-tex">n=22</annotation></semantics></math>
+observations gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mn>2</mn></msub><mo>=</mo><mn>1.2</mn></mrow><annotation encoding="application/x-tex">b_2=1.2</annotation></semantics></math>
+with standard error 0.3. Find (a) the t-statistic for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\beta_2=0</annotation></semantics></math>,
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>R</mi><mn>2</mn></msup><annotation encoding="application/x-tex">R^2</annotation></semantics></math>
+and F-statistic, (c) a 95% confidence interval, and (d) test
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>β</mi><mn>2</mn></msub><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">H_0:\beta_2=1</annotation></semantics></math>
+at 5%.</p>
+</div>
+<h2 id="original-solution-8">Original solution</h2>
+<p><strong>Idea:</strong> With one slope and an intercept, the overall
+F-test is equivalent to the two-sided t-test for the slope. Use
+classical OLS standard errors throughout.</p>
+<p>Residual degrees of freedom:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>−</mo><mi>k</mi><mo>=</mo><mn>22</mn><mo>−</mo><mn>2</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">n-k=22-2=20</annotation></semantics></math>.</p>
+<p><strong>(a)</strong>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><msub><mi>b</mi><mn>2</mn></msub><mo>−</mo><mn>0</mn></mrow><mrow><mi>S</mi><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mn>1.2</mn><mn>0.3</mn></mfrac><mo>=</mo><menclose notation="box"><mn>4</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> t=\frac{b_2-0}{SE(b_2)}=\frac{1.2}{0.3}=\boxed{4}. </annotation></semantics></math></p>
+<p><strong>(b)</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><menclose notation="box"><mn>16</mn></menclose></mrow><annotation encoding="application/x-tex">F=t^2=\boxed{16}</annotation></semantics></math>
+and
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>16</mn><mo>=</mo><mfrac><mrow><mn>20</mn><msup><mi>R</mi><mn>2</mn></msup></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup></mrow></mfrac><mo>⟹</mo><menclose notation="box"><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>16</mn><mn>36</mn></mfrac><mo>=</mo><mfrac><mn>4</mn><mn>9</mn></mfrac><mo>≈</mo><mn>0.4444</mn></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> 16=\frac{20R^2}{1-R^2}\implies\boxed{R^2=\frac{16}{36}=\frac49\approx0.4444}. </annotation></semantics></math></p>
+<p><strong>(c)</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>20</mn><mo>;</mo><mn>0.975</mn></mrow></msub><mo>=</mo><mn>2.086</mn></mrow><annotation encoding="application/x-tex">t_{20;0.975}=2.086</annotation></semantics></math>:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mn>2</mn></msub><mo>±</mo><msub><mi>t</mi><mrow><mn>20</mn><mo>;</mo><mn>0.975</mn></mrow></msub><mi>S</mi><mi>E</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1.2</mn><mo>±</mo><mn>2.086</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><menclose notation="box"><mrow><mo stretchy="true" form="prefix">[</mo><mn>0.5742</mn><mo>,</mo><mn>1.8258</mn><mo stretchy="true" form="postfix">]</mo></mrow></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> b_2\pm t_{20;0.975}SE(b_2)=1.2\pm2.086(0.3)=\boxed{[0.5742,1.8258]}. </annotation></semantics></math></p>
+<p><strong>(d)</strong> Test against a two-sided alternative:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mn>1.2</mn><mo>−</mo><mn>1</mn></mrow><mn>0.3</mn></mfrac><mo>=</mo><mn>0.6667</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> t=\frac{1.2-1}{0.3}=0.6667. </annotation></semantics></math>
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mn>0.6667</mn><mo stretchy="true" form="postfix">|</mo></mrow><mo>&lt;</mo><mn>2.086</mn></mrow><annotation encoding="application/x-tex">|0.6667|&lt;2.086</annotation></semantics></math>,
+<strong>fail to reject</strong> at 5%. The coefficient differs
+significantly from zero, but not significantly from one.</p>
+<h2 id="follow-up-questions-8">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Derive the relationship between t² and R².
+</summary>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub><mo>=</mo><msub><mo>∑</mo><mi>i</mi></msub><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mover><mi>x</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">S_{xx}=\sum_i(x_i-\bar x)^2</annotation></semantics></math>.
+Then
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>E</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>b</mi><mn>2</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>=</mo><mfrac><msup><mi>s</mi><mn>2</mn></msup><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mfrac><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><msubsup><mi>b</mi><mn>2</mn><mn>2</mn></msubsup><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mrow><msup><mi>s</mi><mn>2</mn></msup></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> SE(b_2)^2=\frac{s^2}{S_{xx}},\qquad t^2=\frac{b_2^2S_{xx}}{s^2}. </annotation></semantics></math>
+Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>e</mi><mi>g</mi><mi>S</mi><mi>S</mi><mo>=</mo><msubsup><mi>b</mi><mn>2</mn><mn>2</mn></msubsup><msub><mi>S</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mrow><annotation encoding="application/x-tex">RegSS=b_2^2S_{xx}</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>s</mi><mn>2</mn></msup><mo>=</mo><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s^2=RSS/(n-2)</annotation></semantics></math>,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mfrac><mrow><mi>R</mi><mi>e</mi><mi>g</mi><mi>S</mi><mi>S</mi></mrow><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><msup><mi>R</mi><mn>2</mn></msup></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup></mrow></mfrac><mo>=</mo><mi>F</mi><mi>.</mi></mrow><annotation encoding="application/x-tex"> t^2=\frac{RegSS}{RSS/(n-2)}=\frac{(n-2)R^2}{1-R^2}=F. </annotation></semantics></math></p>
+</details>
+<details>
+<summary>
+Q2: What is the sample correlation between X and Y?
+</summary>
+<p>In simple regression with an intercept,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msubsup><mi>r</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">R^2=r_{XY}^2</annotation></semantics></math>.
+The slope is positive, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mrow><mi>X</mi><mi>Y</mi></mrow></msub><mo>=</mo><msqrt><mrow><mn>4</mn><mi>/</mi><mn>9</mn></mrow></msqrt><mo>=</mo><mn>2</mn><mi>/</mi><mn>3</mn></mrow><annotation encoding="application/x-tex">r_{XY}=\sqrt{4/9}=2/3</annotation></semantics></math>.</p>
+</details>
+<details>
+<summary>
+Q3: What happens to R² if we regress X on Y instead?
+</summary>
+<p>It stays the same because both regressions have
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><msubsup><mi>r</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup></mrow><annotation encoding="application/x-tex">R^2=r_{XY}^2</annotation></semantics></math>.
+But the reverse slope is not generally the reciprocal of the original
+slope:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>b</mi><mrow><mi>Y</mi><mo stretchy="false" form="prefix">|</mo><mi>X</mi></mrow></msub><msub><mi>b</mi><mrow><mi>X</mi><mo stretchy="false" form="prefix">|</mo><mi>Y</mi></mrow></msub><mo>=</mo><msubsup><mi>r</mi><mrow><mi>X</mi><mi>Y</mi></mrow><mn>2</mn></msubsup><mo>⟹</mo><msub><mi>b</mi><mrow><mi>X</mi><mo stretchy="false" form="prefix">|</mo><mi>Y</mi></mrow></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mi>/</mi><mn>9</mn></mrow><mn>1.2</mn></mfrac><mo>=</mo><mfrac><mn>10</mn><mn>27</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> b_{Y|X}b_{X|Y}=r_{XY}^2\implies b_{X|Y}=\frac{4/9}{1.2}=\frac{10}{27}. </annotation></semantics></math></p>
+</details>
+<details>
+<summary>
+Q4: What is the adjusted R²?
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mover><mi>R</mi><mo accent="true">‾</mo></mover><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mfrac><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></mfrac><mo>=</mo><mn>1</mn><mo>−</mo><mfrac><mn>5</mn><mn>9</mn></mfrac><mfrac><mn>21</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.4167</mn><mi>.</mi></mrow><annotation encoding="application/x-tex"> \bar R^2=1-(1-R^2)\frac{n-1}{n-k}=1-\frac59\frac{21}{20}=0.4167. </annotation></semantics></math></p>
+</details>
+<details>
+<summary>
+Q5: What assumptions are needed for exact t inference?
+</summary>
+<p>The classical normal linear model: linearity in parameters, full
+column rank,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>ϵ</mi><mo>∣</mo><mi>X</mi><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E[\epsilon\mid X]=0</annotation></semantics></math>,
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϵ</mi><mo>∣</mo><mi>X</mi><mo>∼</mo><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>I</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\epsilon\mid X\sim N(0,\sigma^2I)</annotation></semantics></math>.
+Normality supplies exact finite-sample t and F distributions; it is not
+required for OLS unbiasedness.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="q10"><h1 id="q10">10. Multiple regression and joint F-test</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<div class="prompt">
+<p>A regression has
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>50</mn></mrow><annotation encoding="application/x-tex">n=50</annotation></semantics></math>
+observations and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">k=5</annotation></semantics></math>
+coefficients including the intercept. The unrestricted RSS is 100.
+Restricting two slopes to zero gives RSS 120. Test the joint null at 5%.
+Can both individual t-statistics be insignificant while the joint F-test
+rejects?</p>
+</div>
+<h2 id="original-solution-9">Original solution</h2>
+<p><strong>Idea:</strong> Measure the loss of fit caused by imposing
+restrictions, relative to the unrestricted model’s residual
+variance.</p>
+<p>There are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">m=2</annotation></semantics></math>
+restrictions:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>:</mo><msub><mi>β</mi><mi>j</mi></msub><mo>=</mo><msub><mi>β</mi><mo>ℓ</mo></msub><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H_0:\beta_j=\beta_\ell=0</annotation></semantics></math>.
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>m</mi></mrow><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>120</mn><mo>−</mo><mn>100</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn></mrow><mrow><mn>100</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>50</mn><mo>−</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><menclose notation="box"><mn>4.5</mn></menclose><mi>.</mi></mrow><annotation encoding="application/x-tex"> F=\frac{(RSS_R-RSS_U)/m}{RSS_U/(n-k)}
+=\frac{(120-100)/2}{100/(50-5)}=\boxed{4.5}. </annotation></semantics></math>
+Under the classical normal regression assumptions and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>∼</mo><msub><mi>F</mi><mrow><mn>2</mn><mo>,</mo><mn>45</mn></mrow></msub></mrow><annotation encoding="application/x-tex">F\sim F_{2,45}</annotation></semantics></math>.
+The 95th percentile is 3.204. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>&gt;</mo><mn>3.204</mn></mrow><annotation encoding="application/x-tex">4.5&gt;3.204</annotation></semantics></math>,
+<strong>reject the joint null</strong>. The p-value is approximately
+0.0165.</p>
+<p><strong>Individual vs. joint significance:</strong> Yes, both
+individual t-tests can be insignificant while the F-test rejects. Highly
+correlated regressors may make individual effects imprecise, while their
+combined effect explains substantial variation. The joint test
+incorporates the covariance of coefficient estimates.</p>
+<div class="visual">
+<div class="visual-title">
+A joint test can reject even if both individual tests do not
+</div>
+<svg viewBox="0 0 570 315" role="img" aria-label="A joint confidence ellipse and individual confidence interval ranges, with the null point inside the marginal ranges but outside the ellipse">
+<rect x="120" y="47" width="300" height="220" fill="#e9eef2" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<ellipse cx="270" cy="157" rx="170" ry="35" transform="rotate(-32 270 157)" fill="#d5efec" stroke="#0c807e" stroke-width="2"/>
+<line x1="75" y1="85" x2="500" y2="85" stroke="#9ca3af"/>
+<line x1="178" y1="25" x2="178" y2="287" stroke="#9ca3af"/>
+<circle cx="178" cy="85" r="6" fill="#c63a42"/>
+<text x="186" y="77" fill="#c63a42">Joint null (0,0)</text>
+<circle cx="270" cy="157" r="5" fill="#0c807e"/>
+<text x="278" y="173">Estimate</text>
+<text x="506" y="89">βⱼ</text><text x="186" y="25">βₗ</text>
+<text x="120" y="303" font-size="12">Dashed rectangle: individual CI
+ranges • Green: joint region</text>
+</svg>
+<p class="note">
+Conceptual illustration, not computed from the given RSS values.
+</p>
+</div>
+<h2 id="follow-up-questions-9">Follow-up questions</h2>
+<details>
+<summary>
+Q1: Why is the denominator degrees of freedom 45, not 47?
+</summary>
+<p>The denominator estimates residual variance using the unrestricted
+model:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>s</mi><mi>U</mi><mn>2</mn></msubsup><mo>=</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><msub><mi>k</mi><mi>U</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>100</mn><mi>/</mi><mn>45</mn></mrow><annotation encoding="application/x-tex">s_U^2=RSS_U/(n-k_U)=100/45</annotation></semantics></math>.
+It estimates five coefficients.</p>
+</details>
+<details>
+<summary>
+Q2: Why is restricted RSS always at least as large as unrestricted RSS?
+</summary>
+<p>The unrestricted model minimizes RSS over a larger feasible set.
+Restricting that set cannot decrease its minimum. This requires no
+normality assumption.</p>
+</details>
+<details>
+<summary>
+Q3: What if there is just one restriction?
+</summary>
+<p>For the same linear restriction and classical standard error,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><msup><mi>t</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">F=t^2</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>∼</mo><msub><mi>F</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi><mo>−</mo><mi>k</mi></mrow></msub></mrow><annotation encoding="application/x-tex">F\sim F_{1,n-k}</annotation></semantics></math>
+under the null. The two-sided t-test and F-test have identical
+p-values.</p>
+</details>
+<details>
+<summary>
+Q4: Derive the partial F-statistic using R².
+</summary>
+<p>Both regressions have the same response and include an intercept, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mi>S</mi><mi>S</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>R</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>T</mi><mi>S</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">RSS=(1-R^2)TSS</annotation></semantics></math>.
+Substitute into the F-statistic:
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo>−</mo><msubsup><mi>R</mi><mi>R</mi><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>m</mi></mrow><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>U</mi><mn>2</mn></msubsup><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex"> F=\frac{(R_U^2-R_R^2)/m}{(1-R_U^2)/(n-k)}. </annotation></semantics></math></p>
+</details>
+<details>
+<summary>
+Q5: Why does multicollinearity increase standard errors?
+</summary>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>Cov</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo>∣</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>σ</mi><mn>2</mn></msup><msup><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup><mi>.</mi></mrow><annotation encoding="application/x-tex"> \operatorname{Cov}(b\mid X)=\sigma^2(X^\top X)^{-1}. </annotation></semantics></math>
+When columns of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+are nearly linearly dependent,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>X</mi><mi>⊤</mi></msup><mi>X</mi></mrow><annotation encoding="application/x-tex">X^\top X</annotation></semantics></math>
+becomes nearly singular, so relevant diagonal elements of the inverse
+can grow large. Multicollinearity does not itself cause OLS bias.</p>
+</details>
+<details>
+<summary>
+Q6: Why does the statistic follow an F-distribution?
+</summary>
+<p>Under the null and classical normal regression assumptions,
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>R</mi></msub><mo>−</mo><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub></mrow><msup><mi>σ</mi><mn>2</mn></msup></mfrac><mo>∼</mo><msubsup><mi>χ</mi><mi>m</mi><mn>2</mn></msubsup><mo>,</mo><mspace width="2.0em"></mspace><mfrac><mrow><mi>R</mi><mi>S</mi><msub><mi>S</mi><mi>U</mi></msub></mrow><msup><mi>σ</mi><mn>2</mn></msup></mfrac><mo>∼</mo><msubsup><mi>χ</mi><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow><mn>2</mn></msubsup><mi>.</mi></mrow><annotation encoding="application/x-tex"> \frac{RSS_R-RSS_U}{\sigma^2}\sim\chi_m^2,\qquad
+\frac{RSS_U}{\sigma^2}\sim\chi_{n-k}^2. </annotation></semantics></math>
+These are independent because the increase in RSS and the unrestricted
+residual correspond to mutually orthogonal projections of the Gaussian
+error vector. Divide each by its degrees of freedom, then take the
+ratio. This connects directly to the projection and idempotent-matrix
+results from Homework 4.</p>
+</details>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article><article aria-labelledby="cheat"><h1 id="cheat">Revision cheat sheet</h1><a class="back top-back" href="#navigation">↑ Back to navigation</a>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Key result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Sampling distributions</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup><mo>,</mo><msub><mi>t</mi><mn>3</mn></msub><mo>,</mo><msub><mi>F</mi><mrow><mn>2</mn><mo>,</mo><mn>2</mn></mrow></msub></mrow><annotation encoding="application/x-tex">\chi_2^2,t_3,F_{2,2}</annotation></semantics></math>;
+tail 0.3679; median 1</td>
+</tr>
+<tr class="even">
+<td>2. Joint normality</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">N(0,4)</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">a=1</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td>3. MLE</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mi>n</mi><mi>/</mi><msub><mo>∑</mo><mi>i</mi></msub><mo>log</mo><msub><mi>X</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">-n/\sum_i\log X_i</annotation></semantics></math>;
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>1</mn><mi>/</mi><msup><mi>θ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">I(\theta)=1/\theta^2</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td>4. Uniform endpoint</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mover><mi>X</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">2\bar X</annotation></semantics></math>
+versus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>M</mi><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">(n+1)M/n</annotation></semantics></math>;
+variance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\theta^2/(3n)</annotation></semantics></math>
+versus
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>θ</mi><mn>2</mn></msup><mi>/</mi><mrow><mo stretchy="true" form="prefix">[</mo><mi>n</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo>+</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">\theta^2/[n(n+2)]</annotation></semantics></math></td>
+</tr>
+<tr class="odd">
+<td>5. Neyman–Pearson</td>
+<td>cutoff 0.4112; power 63.88%</td>
+</tr>
+<tr class="even">
+<td>6. Paired t</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t=2</annotation></semantics></math>;
+fail to reject</td>
+</tr>
+<tr class="odd">
+<td>7. Independence</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>χ</mi><mn>2</mn></msup><mo>=</mo><mn>32</mn></mrow><annotation encoding="application/x-tex">\chi^2=32</annotation></semantics></math>;
+reject</td>
+</tr>
+<tr class="even">
+<td>8. Normality</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>J</mi><mi>B</mi><mo>=</mo><mn>376.67</mn></mrow><annotation encoding="application/x-tex">JB=376.67</annotation></semantics></math>;
+reject</td>
+</tr>
+<tr class="odd">
+<td>9. Simple regression</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mn>4</mn><mo>,</mo><mi>F</mi><mo>=</mo><mn>16</mn><mo>,</mo><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>4</mn><mi>/</mi><mn>9</mn></mrow><annotation encoding="application/x-tex">t=4,F=16,R^2=4/9</annotation></semantics></math></td>
+</tr>
+<tr class="even">
+<td>10. Partial F</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mn>4.5</mn></mrow><annotation encoding="application/x-tex">F=4.5</annotation></semantics></math>;
+reject</td>
+</tr>
+</tbody>
+</table>
+<h2 id="critical-values">Critical values</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Distribution</th>
+<th style="text-align: right;">Lower-tail quantile</th>
+<th style="text-align: right;">Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Standard normal</td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">1.645</td>
+</tr>
+<tr class="even">
+<td>Standard normal</td>
+<td style="text-align: right;">97.5%</td>
+<td style="text-align: right;">1.960</td>
+</tr>
+<tr class="odd">
+<td>Standard normal</td>
+<td style="text-align: right;">99%</td>
+<td style="text-align: right;">2.326</td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>20</mn></msub><annotation encoding="application/x-tex">t_{20}</annotation></semantics></math></td>
+<td style="text-align: right;">97.5%</td>
+<td style="text-align: right;">2.086</td>
+</tr>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mn>24</mn></msub><annotation encoding="application/x-tex">t_{24}</annotation></semantics></math></td>
+<td style="text-align: right;">97.5%</td>
+<td style="text-align: right;">2.064</td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>χ</mi><mn>1</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">\chi_1^2</annotation></semantics></math></td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">3.841</td>
+</tr>
+<tr class="odd">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>χ</mi><mn>2</mn><mn>2</mn></msubsup><annotation encoding="application/x-tex">\chi_2^2</annotation></semantics></math></td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">5.991</td>
+</tr>
+<tr class="even">
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mrow><mn>2</mn><mo>,</mo><mn>45</mn></mrow></msub><annotation encoding="application/x-tex">F_{2,45}</annotation></semantics></math></td>
+<td style="text-align: right;">95%</td>
+<td style="text-align: right;">3.204</td>
+</tr>
+</tbody>
+</table>
+<h2 id="testing-checklist">Testing checklist</h2>
+<ol type="1">
+<li>State hypotheses and direction of the alternative.</li>
+<li>Construct the test statistic.</li>
+<li>Identify its distribution under the null and required
+assumptions.</li>
+<li>Determine the rejection region or compute the p-value.</li>
+<li>Calculate and conclude in context. Fail to reject is not proof of
+the null.</li>
+</ol>
+<p><strong>Suggested study priorities:</strong> Hypothesis testing
+(5–8): 40%; regression (9–10): 30%; estimation (3–4): 20%; distributions
+(1–2): 10%. Practise explaining the underlying principle, not just
+memorizing numbers.</p>
+<a class="back bottom-back" href="#navigation">↑ Back to navigation</a></article></main><footer>Based on the supplied Final_Exam_Questions.pdf and the preceding revision discussion. Suggested follow-ups and schematic figures are original study aids.</footer><script>
+const byId=id=>document.getElementById(id);
+const details=[...document.querySelectorAll('details')];
+byId('expand').onclick=()=>details.forEach(d=>d.open=true);
+byId('collapse').onclick=()=>details.forEach(d=>d.open=false);
+byId('print').onclick=()=>window.print();
+let printState=[];
+window.addEventListener('beforeprint',()=>{printState=details.map(d=>d.open);details.forEach(d=>d.open=true)});
+window.addEventListener('afterprint',()=>details.forEach((d,i)=>d.open=printState[i]));
+function phi(z){let t=1/(1+0.2316419*Math.abs(z));let p=1-Math.exp(-z*z/2)/Math.sqrt(2*Math.PI)*(0.31938153*t-0.356563782*t*t+1.781477937*t**3-1.821255978*t**4+1.330274429*t**5);return z>=0?p:1-p}
+function draw(){
+ let a=+byId('alpha').value,n=+byId('n').value,sd=1/Math.sqrt(n),z=({'0.01':2.326347874,'0.05':1.644853627,'0.1':1.281551566})[a],c=z*sd,b=phi(z-.5/sd);
+ byId('n-value').value=n;byId('a-value').textContent=(a*100).toFixed(0)+'%';byId('b-value').textContent=(b*100).toFixed(2)+'%';byId('power-value').textContent=((1-b)*100).toFixed(2)+'%';
+ let lo=Math.min(-.8,-4*sd),hi=Math.max(1.3,.5+4*sd),x=v=>45+(v-lo)/(hi-lo)*575,y=(v,m)=>202-148*Math.exp(-.5*((v-m)/sd)**2);
+ let path=(m,l,r)=>Array.from({length:181},(_,i)=>{let v=l+(r-l)*i/180;return (i?'L':'M')+x(v).toFixed(2)+','+y(v,m).toFixed(2)}).join(' ');
+ let fill=(m,l,r,color)=>'<path d="'+path(m,l,r)+' L'+x(r)+',202 L'+x(l)+',202 Z" fill="'+color+'" opacity=".42"/>';
+ let markup=fill(.5,lo,c,'#da8a35')+fill(0,c,hi,'#d64c53');
+ markup+='<path d="'+path(0,lo,hi)+'" fill="none" stroke="#617888" stroke-width="2.5"/><path d="'+path(.5,lo,hi)+'" fill="none" stroke="#0c807e" stroke-width="2.5"/>';
+ markup+='<line x1="45" y1="202" x2="620" y2="202" stroke="#94a3b8"/><line x1="'+x(c)+'" y1="34" x2="'+x(c)+'" y2="211" stroke="#223944" stroke-dasharray="5 4"/><text x="'+x(c)+'" y="25" text-anchor="middle">c = '+c.toFixed(4)+'</text>';
+ for(let v=-2;v<=2.5;v+=.25){if(v<lo||v>hi)continue; if(n<9&&Math.round(v*4)%2)continue;markup+='<line x1="'+x(v)+'" x2="'+x(v)+'" y1="202" y2="207" stroke="#94a3b8"/><text x="'+x(v)+'" y="222" text-anchor="middle">'+v.toFixed(2).replace(/0$/,'').replace(/\.$/,'')+'</text>';}
+ markup+='<text x="'+x(0)+'" y="46" text-anchor="end">H₁: μ=0</text><text x="'+x(.5)+'" y="46" text-anchor="start">H₂: μ=0.5</text><text x="330" y="243" text-anchor="middle">Sample mean</text>';
+ byId('np-chart').innerHTML=markup;
+}
+byId('alpha').addEventListener('change',draw);byId('n').addEventListener('input',draw);draw();
+byId('qq-points').innerHTML=Array.from({length:45},(_,i)=>{let v=-1+2*i/44;return '<circle cx="'+(294+197*v)+'" cy="'+(135-52*v-43*v**3)+'" r="3"/>'}).join('');
+</script></body></html>
